@@ -208,13 +208,8 @@ CREATE TABLE notifications (
 -- =====================================================================
 
 -- المستخدمون
--- ملاحظة مهمة: عمود password أدناه يحتوي مبدئيًا على نص وهمي "TEMP_HASH".
--- سبب ذلك أن password_hash() في PHP تولّد قيمة عشوائية مختلفة في كل مرة (salt عشوائي)
--- ولا يمكن توليدها بشكل صحيح من داخل ملف SQL ثابت.
--- لذلك بعد استيراد قاعدة البيانات مباشرة، افتح المتصفح على:
---   http://localhost/productive-families/database/seed_passwords.php
--- وسيقوم هذا الملف تلقائيًا باستبدال TEMP_HASH بكلمات مرور حقيقية مشفّرة
--- بدالة password_hash() لكل الحسابات التجريبية (Admin123 / Seller123 / Customer123).
+-- حسابات العينة بدون كلمة مرور صالحة (TEMP_HASH)، ولا يمكن الدخول بها.
+-- أنشئ حسابًا جديدًا من صفحة التسجيل لتجربة المنصة.
 INSERT INTO users (name, email, phone, password, role, status) VALUES
 ('مدير النظام', 'admin@example.com', '0500000000', 'TEMP_HASH', 'admin', 'active'),
 ('أسرة لمسة بيت', 'seller@example.com', '0511111111', 'TEMP_HASH', 'seller', 'active'),
