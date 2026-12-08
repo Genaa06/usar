@@ -38,7 +38,6 @@ Many home-based businesses sell over WhatsApp and social media with no way to or
 1. Install [XAMPP](https://www.apachefriends.org/) and start **Apache** and **MySQL**.
 2. Copy the project files into a folder named `productive-families` inside `C:\xampp\htdocs\`.
 3. Open http://localhost/phpmyadmin → **Import** → choose `database/database.sql` → **Go**. This creates the `productive_families` database with sample data.
-4. Open http://localhost/productive-families/database/seed_passwords.php once to hash the sample account passwords.
-5. Open http://localhost/productive-families/
+4. Open http://localhost/productive-families/ and create an account from the Register page.
 
 Database settings are in `config/database.php` (XAMPP defaults: user `root`, no password).
