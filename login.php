@@ -66,12 +66,6 @@ require_once 'includes/navbar.php';
 
   <p class="form-note">ليس لديك حساب؟ <a href="register.php" style="color:var(--primary);font-weight:700;">إنشاء حساب جديد</a></p>
 
-  <div class="alert alert-info" style="margin-top:20px;font-size:0.82rem;">
-    حسابات تجريبية للاختبار:<br>
-    Admin: admin@example.com / Admin123<br>
-    Seller: seller@example.com / Seller123<br>
-    Customer: customer@example.com / Customer123
-  </div>
 </div>
 
 <?php require_once 'includes/footer.php'; ?>
